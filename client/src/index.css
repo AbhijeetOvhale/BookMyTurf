@@ -1,0 +1,50 @@
+/* BookMyTurf/client/src/index.css */
+@import "tailwindcss";
+
+:root {
+  --brand-grass: #15803d;
+  --brand-grass-dark: #14532d;
+  --brand-grass-soft: #dcfce7;
+  --brand-grass-hover: #166534;
+  --surface-page: #f8fafc;
+  --surface-card: #ffffff;
+  --surface-muted: #f1f5f9;
+  --border-subtle: #e2e8f0;
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #94a3b8;
+  --slot-available: #15803d;
+  --slot-locked: #d97706;
+  --slot-locked-soft: #fef3c7;
+  --slot-booked: #94a3b8;
+  --status-success: #16a34a;
+  --status-error: #dc2626;
+  --status-error-soft: #fee2e2;
+}
+
+@theme inline {
+  --color-brand: var(--brand-grass);
+  --color-brand-dark: var(--brand-grass-dark);
+  --color-brand-soft: var(--brand-grass-soft);
+  --color-brand-hover: var(--brand-grass-hover);
+  --color-page: var(--surface-page);
+  --color-card: var(--surface-card);
+  --color-muted: var(--surface-muted);
+  --color-subtle: var(--border-subtle);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-slot-available: var(--slot-available);
+  --color-slot-locked: var(--slot-locked);
+  --color-slot-locked-soft: var(--slot-locked-soft);
+  --color-slot-booked: var(--slot-booked);
+  --color-success: var(--status-success);
+  --color-error: var(--status-error);
+  --color-error-soft: var(--status-error-soft);
+}
+
+body {
+  margin: 0;
+  background: var(--surface-page);
+  color: var(--ink-primary);
+}
