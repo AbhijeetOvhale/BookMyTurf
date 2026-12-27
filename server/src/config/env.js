@@ -6,6 +6,7 @@ const envSchema = z.object({
   PORT: z.coerce.number().default(5000),
   MONGODB_URI: z.string().startsWith('mongodb'),
   CLIENT_ORIGIN: z.url(),
+  JWT_ACCESS_SECRET: z.string().min(32),
 });
 
 const parsed = envSchema.safeParse(process.env);
