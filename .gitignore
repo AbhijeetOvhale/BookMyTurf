@@ -25,8 +25,8 @@ server/.env.*
 !client/.env.example
 !server/.env.example
 
-bookmyturf.txt
-bookmyturfdoc.txt
+bookmyturf.md
+bookmyturfdoc.md
 
 .vscode/*
 !.vscode/extensions.json
