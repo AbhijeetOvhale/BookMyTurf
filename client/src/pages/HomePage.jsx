@@ -1,4 +1,5 @@
 // BookMyTurf/client/src/pages/HomePage.jsx
+import { Link } from 'react-router';
 import { useAuth } from '../hooks/useAuth.js';
 
 export default function HomePage() {
@@ -9,7 +10,13 @@ export default function HomePage() {
       <section className="rounded-xl border border-subtle bg-card p-6">
         <h1 className="text-2xl font-bold text-brand">Welcome, {user.name}</h1>
         <p className="mt-1 text-ink-secondary">Signed in as {user.role.replace('_', ' ').toLowerCase()}</p>
-        <button onClick={() => logout().catch(() => alert('Logout failed. Try again.'))}
+        {user.role === 'SUPER_ADMIN' && (
+          <nav className="mt-4 flex gap-4 font-medium text-brand">
+            <Link to="/admin/organizations">Organizations</Link>
+            <Link to="/admin/users">Users</Link>
+          </nav>
+        )}
+        <button onClick={() => logout().catch(() => window.alert('Logout failed. Try again.'))}
           className="mt-4 rounded-lg border border-subtle px-4 py-2 font-medium">
           Log out
         </button>
