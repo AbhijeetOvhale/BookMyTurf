@@ -6,6 +6,7 @@ import RegisterPage from '../pages/auth/RegisterPage.jsx';
 import HomePage from '../pages/HomePage.jsx';
 import AdminDashboardPage from '../pages/admin/AdminDashboardPage.jsx';
 import ManageUsersPage from '../pages/admin/ManageUsersPage.jsx';
+import VenueSetupPage from '../pages/owner/VenueSetupPage.jsx';
 
 export default function AppRoutes() {
   return (
@@ -20,6 +21,9 @@ export default function AppRoutes() {
       <Route element={<ProtectedRoute roles={['SUPER_ADMIN']} />}>
         <Route path="/admin/organizations" element={<AdminDashboardPage />} />
         <Route path="/admin/users" element={<ManageUsersPage />} />
+      </Route>
+      <Route element={<ProtectedRoute roles={['TURF_OWNER']} />}>
+        <Route path="/owner/turfs" element={<VenueSetupPage />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
