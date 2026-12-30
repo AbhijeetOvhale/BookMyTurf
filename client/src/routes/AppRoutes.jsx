@@ -7,6 +7,7 @@ import HomePage from '../pages/HomePage.jsx';
 import AdminDashboardPage from '../pages/admin/AdminDashboardPage.jsx';
 import ManageUsersPage from '../pages/admin/ManageUsersPage.jsx';
 import VenueSetupPage from '../pages/owner/VenueSetupPage.jsx';
+import PricingPage from '../pages/owner/PricingPage.jsx';
 
 export default function AppRoutes() {
   return (
@@ -24,6 +25,7 @@ export default function AppRoutes() {
       </Route>
       <Route element={<ProtectedRoute roles={['TURF_OWNER']} />}>
         <Route path="/owner/turfs" element={<VenueSetupPage />} />
+        <Route path="/owner/courts/:courtId/pricing" element={<PricingPage />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>

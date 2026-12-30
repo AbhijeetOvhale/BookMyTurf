@@ -102,6 +102,7 @@ export default function VenueSetupPage() {
                   {court.name} · {court.sport} · ₹{court.basePricePaise / 100}/hr
                   {!court.isActive && ' · Inactive'}
                 </p>
+                <Link to={`/owner/courts/${court._id}/pricing`} className="font-medium text-brand">Pricing</Link>
                 <button onClick={() => setEditing(court._id)} className="font-medium text-brand">Edit</button>
               </div>
               {form(court._id, COURT_FIELDS, courtValues(court),
