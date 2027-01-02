@@ -8,6 +8,8 @@ import AdminDashboardPage from '../pages/admin/AdminDashboardPage.jsx';
 import ManageUsersPage from '../pages/admin/ManageUsersPage.jsx';
 import VenueSetupPage from '../pages/owner/VenueSetupPage.jsx';
 import PricingPage from '../pages/owner/PricingPage.jsx';
+import DiscoverPage from '../pages/player/DiscoverPage.jsx';
+import TurfDetailPage from '../pages/player/TurfDetailPage.jsx';
 
 export default function AppRoutes() {
   return (
@@ -27,6 +29,8 @@ export default function AppRoutes() {
         <Route path="/owner/turfs" element={<VenueSetupPage />} />
         <Route path="/owner/courts/:courtId/pricing" element={<PricingPage />} />
       </Route>
+      <Route path="/turfs" element={<DiscoverPage />} />
+      <Route path="/turfs/:venueId" element={<TurfDetailPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

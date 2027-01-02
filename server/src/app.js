@@ -10,6 +10,7 @@ import { notFound, errorHandler } from './middlewares/errorHandler.js';
 import { authRoutes } from './routes/authRoutes.js';
 import { adminRoutes } from './routes/adminRoutes.js';
 import { venueRoutes } from './routes/venueRoutes.js';
+import { discoveryRoutes } from './routes/discoveryRoutes.js';
 
 export const app = express();
 
@@ -27,6 +28,7 @@ app.get('/api/health', (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/venues', venueRoutes);
+app.use('/api/turfs', discoveryRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

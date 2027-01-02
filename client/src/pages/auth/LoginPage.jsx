@@ -48,6 +48,7 @@ export default function LoginPage() {
           className="w-full rounded-lg bg-brand py-2.5 font-semibold text-white hover:bg-brand-hover disabled:opacity-60">
           {busy ? 'Logging in...' : 'Log in'}
         </button>
+        <Link to="/turfs" className="mt-4 block text-center font-medium text-brand">Browse turfs</Link>
         <p className="text-center text-sm">
           New here? <Link to="/register" className="font-medium text-brand">Create an account</Link>
         </p>

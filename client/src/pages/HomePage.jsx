@@ -19,6 +19,7 @@ export default function HomePage() {
         {user.role === 'TURF_OWNER' && (
           <Link to="/owner/turfs" className="mt-4 block font-medium text-brand">My turfs</Link>
         )}
+        <Link to="/turfs" className="mt-4 block text-center font-medium text-brand">Browse turfs</Link>
         <button onClick={() => logout().catch(() => window.alert('Logout failed. Try again.'))}
           className="mt-4 rounded-lg border border-subtle px-4 py-2 font-medium">
           Log out
